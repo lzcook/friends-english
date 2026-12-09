@@ -15,33 +15,34 @@
 
 | 天数 | 内容 |
 |---|---|
-| 第 1-4 天 | 每天一个场景点：读原剧片段 → 理解题 → 学 6-7 个常用表达 → 练习（挖空、中译英、换场景造句）→ **开口任务**（AI 角色扮演 + 雅思小题） |
-| 第 5 天 | 结业日：15 道中译英测验 + 不给提示的场景实战 + 雅思 Part 2/3 模拟 |
+| 第 1-4 天 | 每天一个场景点：读原剧片段 → 理解题 → 学 6-7 个常用表达 → **跟读**（3 句带重读、意群、语调标注的原剧台词）→ 练习（挖空、中译英、换场景造句）→ **开口任务**（AI 角色扮演 + 雅思小题）；课后 15 分钟用原声跟读 |
+| 第 5 天 | 结业日：15 道中译英测验 + 不给提示的场景实战 + 雅思 Part 2/3 模拟 + 跟读验收 |
 
-为了避免"看完没收获"，课程有三条硬规则：
+为了避免"看完没收获"，课程有四条硬规则：
 
 1. **每课必须开口**：没有完成角色扮演或雅思小题，不算学完。
 2. **学能直接用的表达，不背零散单词**：例如 `drift apart`、`I wish I could, but...`。
 3. **先复习再学新课**：每次开新会话都带上之前的"表达卡"，AI 会先用中文提示考你。
+4. **每天跟读**：说英语听起来平，主要是节奏和语调的问题。每个场景有一个发音主题（重音节拍、弱读、连读、意群、语调……），每天跟读 3 句原剧台词，录音和原声对比。方法见 [跟读与发音](docs/shadowing.md)。
 
 ## 12 个场景
 
-| # | 场景 | 对应雅思话题 |
-|---|---|---|
-| 01 | [打招呼、介绍与闲聊](docs/scenes/01-打招呼介绍与闲聊.md) | Friends、Meeting people |
-| 02 | [咖啡馆点单与餐厅服务](docs/scenes/02-咖啡馆点单与餐厅服务.md) | Food、Restaurants |
-| 03 | [合租、室友与家务](docs/scenes/03-合租室友与家务.md) | Home & Accommodation |
-| 04 | [工作与找工作](docs/scenes/04-工作与找工作.md) | Work or Study |
-| 05 | [钱与购物](docs/scenes/05-钱与购物.md) | Shopping、Money |
-| 06 | [邀请、约会与拒绝](docs/scenes/06-邀请约会与拒绝.md) | Weekends、Going out |
-| 07 | [安慰与给建议](docs/scenes/07-安慰与给建议.md) | Helping someone |
-| 08 | [分歧、争吵与道歉](docs/scenes/08-分歧争吵与道歉.md) | Disagreements |
-| 09 | [看病与医院](docs/scenes/09-看病与医院.md) | Health |
-| 10 | [家庭与亲戚](docs/scenes/10-家庭与亲戚.md) | Family |
-| 11 | [讲经历与讲故事](docs/scenes/11-讲经历与讲故事.md) | Part 2 叙事题 |
-| 12 | [表达观点与情绪](docs/scenes/12-表达观点与情绪.md) | Part 3 观点讨论 |
+| # | 场景 | 对应雅思话题 | 发音重点 |
+|---|---|---|---|
+| 01 | [打招呼、介绍与闲聊](docs/scenes/01-打招呼介绍与闲聊.md) | Friends、Meeting people | 重音节拍 |
+| 02 | [咖啡馆点单与餐厅服务](docs/scenes/02-咖啡馆点单与餐厅服务.md) | Food、Restaurants | 弱读 |
+| 03 | [合租、室友与家务](docs/scenes/03-合租室友与家务.md) | Home & Accommodation | 连读 |
+| 04 | [工作与找工作](docs/scenes/04-工作与找工作.md) | Work or Study | 意群与停顿 |
+| 05 | [钱与购物](docs/scenes/05-钱与购物.md) | Shopping、Money | 单词重音与数字 |
+| 06 | [邀请、约会与拒绝](docs/scenes/06-邀请约会与拒绝.md) | Weekends、Going out | 问句语调 |
+| 07 | [安慰与给建议](docs/scenes/07-安慰与给建议.md) | Helping someone | 语调表达态度 |
+| 08 | [分歧、争吵与道歉](docs/scenes/08-分歧争吵与道歉.md) | Disagreements | 对比重音 |
+| 09 | [看病与医院](docs/scenes/09-看病与医院.md) | Health | 词尾辅音 |
+| 10 | [家庭与亲戚](docs/scenes/10-家庭与亲戚.md) | Family | 缩约与 h 脱落 |
+| 11 | [讲经历与讲故事](docs/scenes/11-讲经历与讲故事.md) | Part 2 叙事题 | 叙事节奏 |
+| 12 | [表达观点与情绪](docs/scenes/12-表达观点与情绪.md) | Part 3 观点讨论 | 情绪与强调 |
 
-共 60 天，约 330 个表达。
+共 60 天，约 330 个表达、144 句跟读句。
 
 ## 怎么用
 
@@ -51,17 +52,33 @@
 
 更多说明见 [docs/scenes/README.md](docs/scenes/README.md)。
 
+### 网页版（合并阅读）
+
+在线阅读：https://lzcook.github.io/friends-english/
+
+[site/index.html](site/index.html) 把使用说明、跟读方法和 12 个场景合并成一个网页，也可以下载后用浏览器直接打开，离线阅读：
+
+- 左侧目录，可以给每天打"已完成"，进度保存在本机浏览器里。
+- 理解题、练习、测验的答案和表达卡的英文默认遮住，点一下才显示，方便自测。
+- 原剧台词点一下就朗读，跟读句有朗读按钮，语速可调。用的是浏览器自带的机器语音，只作节奏参考，跟读请以原剧原声为准。
+
+网页由 `python3 scripts/build_html.py` 从 Markdown 文档生成（需要安装 pandoc），修改文档后重新运行即可。
+
 ## 目录
 
 ```
 docs/
   design.md              整体设计文档（课程理念、结构、后续网页版规划）
+  shadowing.md           跟读与发音方法、标注符号、12 个单元的发音路线
   scenes/                12 个场景的课程文档
     _tutor_protocol.md   所有场景共用的 AI 导师规则
 scripts/
   extract_scenes.py      从中英文剧本中提取英文台词并按场景编号
   embed_protocol.py      把导师规则同步到所有场景文档
-  verify_quotes.py       校验文档中的台词片段是否出自剧本、文档结构是否完整
+  verify_quotes.py       校验台词片段和跟读句是否出自剧本、标注是否和原句一致、文档结构是否完整
+  build_html.py          把所有文档合并成网页 site/index.html
+site/
+  index.html             合并后的网页版
 ```
 
 本仓库**不包含剧本原文**。如果你自己有《老友记》第一季中英文剧本（每集一个 `.md`，英文在前、中文在后），可以在本地生成按场景拆分的英文剧本，用于校验或扩展课程：
